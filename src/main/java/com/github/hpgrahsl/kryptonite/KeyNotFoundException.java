@@ -17,7 +17,7 @@
 package com.github.hpgrahsl.kryptonite;
 
 @SuppressWarnings("serial")
-public class KeyNotFoundException extends RuntimeException {
+public class KeyNotFoundException extends KeyException {
 
   public KeyNotFoundException() {
   }
